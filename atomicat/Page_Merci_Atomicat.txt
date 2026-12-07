@@ -1,4 +1,4 @@
-<!-- Cole todo o conteúdo deste arquivo em um único elemento HTML da Atomicat. -->
+<!-- Atomicat : cole todo este bloco em um único elemento HTML de largura total. -->
 <style>
   html,
   body {
